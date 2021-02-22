@@ -40,6 +40,7 @@ Properties:
 Properties:
 
 * User - The user that created the group
+* Title
 * Users - Atleast 1 user
 
 ***
