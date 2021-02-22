@@ -1,8 +1,9 @@
 #Services
 ###Notification service
+
 *Real time notifications
 
-
+***
 ###Authetication service
 
 *Register
@@ -13,11 +14,11 @@
 *Disconnection
 
 
-
+***
 ###Identity service
 *User details ?
 
-
+***
 ###Post service
 *GetPostById
 *Add post
@@ -29,6 +30,13 @@
 *Location(length , width)
 
 
+***
+###Comment service
+*Add comment
+*Delete comment
+
+
+***
 ###Social service
 *Manage friends
 *GetFriendById
