@@ -2,7 +2,7 @@
 
 * [Users Repository](https://github.com/roeec84/FakelookServer/wiki/User-Repository)
 * [Posts Repository](https://github.com/roeec84/FakelookServer/wiki/Posts-Repository)
-* Groups Repository
+* [Groups Repository](https://github.com/roeec84/FakelookServer/wiki/Groups-Repository)
 
 # Services
 
