@@ -2,7 +2,8 @@
 ### Notification service
 
 * Real time notifications
-
+> Like to post
+* Receiving messages  
 ***
 ### Authentication service
 
@@ -37,13 +38,16 @@
 * Add comment
 * Delete comment
 
-
+***
+### Like Service ?
+* Add like to post
+* Add like to comment
+* Add like to user
 ***
 ### Social service
 * Manage friends
 > add friend
 >> delete friend
-
 * GetFriendById
 * Manage group
 >  group name
