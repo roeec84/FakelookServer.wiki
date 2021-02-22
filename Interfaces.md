@@ -2,6 +2,7 @@
 
 * Users Repository
 * Posts Repository
+* Groups Repository
 
 # Services
 
