@@ -1,6 +1,6 @@
 # DAL
 
-* Users Repository
+* [Users Repository](https://github.com/roeec84/FakelookServer/wiki/User-Repository)
 * Posts Repository
 * Groups Repository
 
