@@ -26,8 +26,10 @@
 * Edit post
 * Add text
 * Add like/dislike
+* Add friend tag
 * tags
 * Location(length , width)
+*Date and time(automatic save)
 
 
 ***
@@ -39,6 +41,21 @@
 ***
 ### Social service
 * Manage friends
+> add friend
+>> delete friend
+
 * GetFriendById
 * Manage group
+>  group name
+>> add Group
+>>> delete group
+>>>> delete/add friend
 * GetGroupById
+
+
+***
+### Map service?
+* Update map
+* zoom in and out
+* Map resolution
+* Location from post
