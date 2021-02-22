@@ -30,7 +30,7 @@
 * Add friend tag
 * tags
 * Location(len , lat)
-*
+* Who can see the post ?
 *Date and time(automatic save)
 
 
