@@ -35,3 +35,11 @@ Properties:
 * Tags - Not required
 
 ***
+### Group
+
+Properties:
+
+* User - The user that created the group
+* Users - Atleast 1 user
+
+***
