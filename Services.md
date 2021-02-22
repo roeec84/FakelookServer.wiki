@@ -30,6 +30,7 @@
 * Add friend tag
 * tags
 * Location(len , lat)
+*
 *Date and time(automatic save)
 
 
@@ -48,6 +49,7 @@
 * Manage friends
 > add friend
 >> delete friend
+*Block friend
 * GetFriendById
 * Manage group
 >  group name
