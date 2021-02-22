@@ -29,7 +29,7 @@
 * Add like/dislike
 * Add friend tag
 * tags
-* Location(length , width)
+* Location(len , lat)
 *Date and time(automatic save)
 
 
