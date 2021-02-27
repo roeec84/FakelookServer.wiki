@@ -12,6 +12,7 @@
 * Login from Facebook
 * Login from Google
 * Forgot password
+* Reset password
 * Disconnection
 
 
