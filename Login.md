@@ -1,6 +1,8 @@
 # Login
  ##  Description
-Login web method.
+* Login web method.
+* Login from Facebook
+* Login from Google
 
 ***
 # Request Headers
