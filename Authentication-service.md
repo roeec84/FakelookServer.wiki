@@ -1,7 +1,7 @@
 ## Authentication service
 
 * Register
-* Login
+* [Login](https://github.com/roeec84/FakelookServer/wiki/Login)
 * Login from Facebook
 * Login from Google
 * Forgot password
