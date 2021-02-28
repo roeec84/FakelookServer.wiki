@@ -1,0 +1,4 @@
+# Development View
+
+
+In this page you should add diagram describes the development view of your architecture. Which projects?? which IDE??? Git Repository?? etc....
