@@ -5,18 +5,6 @@
 > Like to post
 * Receiving messages  
 ***
-### Authentication service
-
-* Register
-* Login
-* Login from Facebook
-* Login from Google
-* Forgot password
-* Reset password
-* Disconnection
-
-
-***
 ### Identity service
 * User details ?
 
