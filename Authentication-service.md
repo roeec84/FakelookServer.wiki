@@ -2,6 +2,6 @@
 
 * Register
 * [Login](https://github.com/roeec84/FakelookServer/wiki/Login)
-* Forgot password
+* [Forgot-Password](https://github.com/roeec84/FakelookServer/wiki/Forgot-Password)
 * [Reset-Password](https://github.com/roeec84/FakelookServer/wiki/Reset-Password)
 * Disconnection
