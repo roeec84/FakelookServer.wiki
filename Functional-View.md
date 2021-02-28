@@ -1,0 +1,3 @@
+# Functional View
+
+In this page you should add diagram that describes the functional view of the architecture. The Functional view of a system defines the architectural elements that deliver the functions of the system being described.
